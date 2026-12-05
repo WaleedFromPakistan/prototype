@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Technical Experts · Valuation Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header class="top">
+<span class="logo">TE</span>
+<span class="bname">Technical Experts<span class="brandsub"> · Valuation Portal</span></span>
+</header>
+<main>
+<div class="col">
+<div class="panel scard">
+<form action="../02-verify-code/index.html">
+<div>
+<h1>Sign in</h1>
+<p class="sub">Staff access to the Valuation Portal</p>
+</div>
+<label class="fld">Email or user ID<input class="inp" id="em" type="text" autocomplete="username"></label>
+<label class="fld">Password
+<span class="pw"><input class="inp" id="pw" type="password" autocomplete="current-password"><button type="button" class="pwt" id="pwt" aria-label="Show password">Show</button></span>
+</label>
+<div class="opts">
+<label><input type="checkbox" checked> Remember this device</label>
+<a href="#">Forgot password?</a>
+</div>
+<button type="submit" class="btn btnp go">Continue</button>
+</form>
+</div>
+<div class="note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span>For authorised staff only. Sign-ins and report activity are logged.</span></div>
+</div>
+</main>
+<footer>
+<span>© 2026 Technical Experts, Lahore. All rights reserved.</span>
+<span>Privacy · Terms of use · Support</span>
+</footer>
+</div>
+<script>
+(function () {
+  var pw = document.getElementById('pw'), t = document.getElementById('pwt');
+  t.addEventListener('click', function () {
+    var show = pw.type === 'password';
+    pw.type = show ? 'text' : 'password';
+    t.textContent = show ? 'Hide' : 'Show';
+    t.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+  });
+})();
+</script>
+</body>
+</html>

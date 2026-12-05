@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New valuation · Technical Experts · Valuation Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header class="top">
+<a class="brand" href="../03-dashboard/index.html" aria-label="Valuation Portal home"><span class="logo">TE</span><span class="bname">Technical Experts<span class="brandsub"> · Valuation Portal</span></span></a>
+<form class="hsearch" role="search" action="../04-all-valuations/index.html"><label><span class="vh">Search valuations</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"  aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input type="search" placeholder="Search case ID, account or bank"></label></form>
+<div class="hright">
+<a class="ibtn hicon" href="../04-all-valuations/index.html" aria-label="Search valuations"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"  aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></a>
+<span class="hbranch">Lahore Head Office</span>
+<a class="ibtn" href="../06-expiring-reports/index.html" aria-label="Notifications: 14 reports need attention"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"></path><path d="M10 20a2 2 0 0 0 4 0"></path></svg><span class="bcount num">14</span></a>
+<div class="huserwrap"><span class="avatar">AU</span><span class="huser"><b>Admin User</b><span>Valuation Officer</span></span></div>
+<a class="ibtn hsignout" href="../01-sign-in/index.html" aria-label="Sign out" title="Sign out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"></path><path d="M10 17l5-5-5-5"></path><path d="M15 12H4"></path></svg></a>
+</div>
+</header>
+<div class="body">
+<nav class="side" aria-label="Main">
+<div class="ng">Overview</div>
+<a class="nv" href="../03-dashboard/index.html" title="Dashboard"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg><span class="nlbl">Dashboard</span></a>
+<div class="ng">Valuations</div>
+<a class="nv" href="../04-all-valuations/index.html" title="All valuations"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg><span class="nlbl">All valuations</span><span class="nbadge num">69</span></a>
+<a class="nv on" href="../07-new-valuation/index.html" title="New valuation" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M12 8v8M8 12h8"></path></svg><span class="nlbl">New valuation</span></a>
+<a class="nv" href="../05-awaiting-approval/index.html" title="Awaiting approval"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><path d="M9 12l2 2 4-4"></path><circle cx="12" cy="12" r="9"></circle></svg><span class="nlbl">Awaiting approval</span><span class="nbadge nb-w num">1</span></a>
+<div class="ng">Reports</div>
+<a class="nv" href="../06-expiring-reports/index.html" title="Expiring reports"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2 2M9 2h6"></path></svg><span class="nlbl">Expiring reports</span><span class="nbadge nb-r num">14</span></a>
+<div class="sidefoot">Version 2.4.0<br>Data as of 05 Dec 2026, 18:00</div>
+</nav>
+<main class="mainp">
+<div class="wrap">
+<div class="phead">
+<div>
+<div class="crumb">Home / Valuations / New valuation</div>
+<h1 class="pgt">New valuation report</h1>
+<div class="psub">Sections follow the bank's evaluation report. Fields marked <span class="rq">*</span> are required.</div>
+</div>
+<div class="hbtns">
+<a class="btn" href="index.html">Load sample case</a>
+<a class="btn" href="../04-all-valuations/index.html">Cancel</a>
+</div>
+</div>
+
+<nav class="panel stepper" aria-label="Form sections">
+<a href="#sec-1"><span class="num stn">✓</span><span class="stl">Case</span></a>
+<a href="#sec-2"><span class="num stn">✓</span><span class="stl">Parties</span></a>
+<a href="#sec-3"><span class="num stn">✓</span><span class="stl">Property</span></a>
+<a href="#sec-4"><span class="num stn">✓</span><span class="stl">Site</span></a>
+<a href="#sec-5"><span class="num stn">✓</span><span class="stl">Land</span></a>
+<a href="#sec-6"><span class="num stn">✓</span><span class="stl">Building</span></a>
+<a href="#sec-7"><span class="num stn">✓</span><span class="stl">FSV</span></a>
+<a href="#sec-8"><span class="num stn">✓</span><span class="stl">Photos</span></a>
+</nav>
+
+<form class="fwrap" action="../08-report/index.html">
+<div class="fcol">
+<section id="sec-1" class="panel">
+<div class="ph"><h2 class="pt">1. Evaluation summary · Case details</h2><span class="sm">Report section 1</span></div>
+<div class="pb fgrid" style="padding:18px">
+<label class="fld">Bank<select class="inp"><option selected>AlBaraka Bank (Pakistan) Limited</option><option>Meezan Bank Limited</option><option>Habib Bank Limited</option><option>Bank Alfalah Limited</option><option>United Bank Limited</option></select></label>
+<label class="fld">Bank branch<input class="inp" value="Railway Road Branch, Raiwind" placeholder="e.g. Railway Road Branch, Raiwind"></label>
+<label class="fld">Account reference<input class="inp mono" value="EIN.2799" placeholder="e.g. EIN.2799"></label>
+<label class="fld full">Requesting bank and officer<input class="inp" value="The Manager-RCAD (Central), AlBaraka Bank (Pakistan) Limited, 76-R-1, M.A. Johar Town, Lahore"></label>
+<label class="fld">Date site surveyed<input class="inp" type="date" value="2026-10-30"></label>
+<label class="fld">Date of report<input class="inp" type="date" value="2026-10-31"></label>
+<label class="fld">Documents submitted by branch<input class="inp" value="Relevant documents of property"></label>
+<div class="fld">Appraised by<div class="inp ro">M/s Technical Experts</div></div>
+</div>
+</section>
+<section id="sec-2" class="panel">
+<div class="ph"><h2 class="pt">Parties</h2><span class="sm">Report section 1</span></div>
+<div class="pb fgrid" style="padding:18px">
+<label class="fld"><span>Title of account / purchaser <span class="rq">*</span></span><input class="inp" value="Mr. Hafiz Ghulam Mustafa Sajjad"></label>
+<label class="fld">Purchaser parentage<input class="inp" value="S/O Mr. Sajjad Hussain Sheikh" placeholder="S/O, W/O or D/O"></label>
+<label class="fld" style="grid-column:1 / -1">Seller or owner name(s)<textarea placeholder="One owner per line, with parentage" class="inp ta" style="height:68px">Mr. Younas John S/O Mr. Bashir Masih
+Mst. Nasreen W/O Mr. Younas John</textarea></label>
+</div>
+</section>
+<section id="sec-3" class="panel">
+<div class="ph"><h2 class="pt">Property description and title</h2><span class="sm">Report section 1</span></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:16px">
+<div class="fgrid fg180">
+<label class="fld">Property type<select class="inp"><option selected>Residential House</option><option>Residential Plot</option><option>Commercial Shop</option><option>Commercial Building</option><option>Agricultural Land</option></select></label>
+<label class="fld">Khewat no.<input class="inp" value="169"></label><label class="fld">Khatoni no.<input class="inp" value="741 to 766/2"></label><label class="fld">Mouza<input class="inp" value="Kasur Baroon"></label><label class="fld">Tehsil<input class="inp" value="Kasur"></label>
+<label class="fld"><span>District <span class="rq">*</span></span><input class="inp" value="Kasur"></label>
+</div>
+<label class="fld">Locality / street address<input class="inp" value="Haji Park, Saddar Dewan Road" placeholder="e.g. Haji Park, Saddar Dewan Road"></label>
+<div class="fgrid" style="align-items:start">
+<label class="fld"><span>Area of land <span class="rq">*</span></span><span class="ig"><input class="inp num" type="number" inputmode="decimal" step="0.01" value="3.33"><span class="sfx">Marla</span></span><span class="hint">= 3 Marla & 75 sft (3.33 Marla)</span></label>
+<div class="fld">Total approved covered area<div class="inp num ro">1,167 sft (GF 700 sft & FF 467 sft)</div><span class="hint">Calculated from the building section</span></div>
+<div class="fld">Category<div class="inp ro">Land, Building</div></div>
+</div>
+<fieldset class="fs"><legend>Land control violations</legend><div class="rads"><label class="rad"><input type="radio" name="viol" checked> None</label><label class="rad"><input type="radio" name="viol"> Minor</label><label class="rad"><input type="radio" name="viol"> Major</label></div></fieldset>
+</div>
+</section>
+<section id="sec-4" class="panel">
+<div class="ph"><h2 class="pt">2–5. Surroundings, site plan and status</h2><span class="sm">Report sections 2–5</span></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:18px">
+<div class="fgrid2">
+<label class="fld">North<input class="inp" value="House"></label><label class="fld">South<input class="inp" value="Street"></label><label class="fld">East<input class="inp" value="House"></label><label class="fld">West<input class="inp" value="House"></label>
+<label class="fld">Frontage<span class="ig"><input class="inp num" type="number" inputmode="decimal" value="15" ><span class="sfx">ft</span></span></label><label class="fld">Depth<span class="ig"><input class="inp num" type="number" inputmode="decimal" value="50" ><span class="sfx">ft</span></span></label>
+</div>
+<fieldset class="fs"><legend>Any significant problem?</legend><div class="rads"><label class="rad"><input type="radio" name="sig" checked> No</label><label class="rad"><input type="radio" name="sig"> Yes</label></div></fieldset>
+<div>
+<div class="sublbl">Site plan · civic amenities in the vicinity</div>
+<div class="amlist">
+<div class="amrow" role="radiogroup" aria-label="Electric meter"><span>a) Electric meter</span><span class="amopts"><label class="rad sm13"><input type="radio" name="am-u_elec" checked> Yes</label><label class="rad sm13"><input type="radio" name="am-u_elec"> No</label></span></div>
+<div class="amrow" role="radiogroup" aria-label="Water"><span>b) Water</span><span class="amopts"><label class="rad sm13"><input type="radio" name="am-u_water" checked> Yes</label><label class="rad sm13"><input type="radio" name="am-u_water"> No</label></span></div>
+<div class="amrow" role="radiogroup" aria-label="Sui gas"><span>c) Sui gas</span><span class="amopts"><label class="rad sm13"><input type="radio" name="am-u_gas" checked> Yes</label><label class="rad sm13"><input type="radio" name="am-u_gas"> No</label></span></div>
+<div class="amrow" role="radiogroup" aria-label="Sewerage"><span>d) Sewerage</span><span class="amopts"><label class="rad sm13"><input type="radio" name="am-u_sewer" checked> Yes</label><label class="rad sm13"><input type="radio" name="am-u_sewer"> No</label></span></div>
+<div class="amrow" role="radiogroup" aria-label="Electric sub-station / transformer"><span>e) Electric sub-station / transformer</span><span class="amopts"><label class="rad sm13"><input type="radio" name="am-u_trans" checked> Yes</label><label class="rad sm13"><input type="radio" name="am-u_trans"> No</label></span></div>
+<div class="amrow" role="radiogroup" aria-label="Telephone"><span>f) Telephone</span><span class="amopts"><label class="rad sm13"><input type="radio" name="am-u_tel" checked> Yes</label><label class="rad sm13"><input type="radio" name="am-u_tel"> No</label></span></div>
+</div>
+</div>
+<div class="fgrid">
+<label class="fld">4. Status of property<select class="inp"><option selected>Residential</option><option>Commercial</option><option>Industrial</option><option>Agricultural</option></select></label>
+<label class="fld">5. Status of occupancy<select class="inp"><option selected>Self-Occupied</option><option>Rented</option><option>Vacant</option><option>Under Construction</option></select></label>
+</div>
+</div>
+</section>
+<section id="sec-5" class="panel">
+<div class="ph"><h2 class="pt">6–7. Land rate and land valuation</h2><span class="sm">Report sections 6–7</span></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:14px">
+<div class="fgrid fg240">
+<label class="fld"><span>Current market rate of land <span class="rq">*</span></span><span class="ig"><input class="inp num" type="number" inputmode="decimal" value="750000" ><span class="sfx">Rs / Marla</span></span></label>
+</div>
+<div class="calcbox"><span style="color:#536171">Assessment of land: 3.33 Marla × Rs. 750,000 per Marla</span><span class="num" style="font-weight:600">Rs. 2,497,500</span></div>
+</div>
+</section>
+<section id="sec-6" class="panel">
+<div class="ph"><h2 class="pt">8–12. Building features, age and covered area</h2><span class="sm">Report sections 8–12</span></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:18px">
+<div class="fgrid">
+<label class="fld">Storeys<select class="inp"><option>Single-storey</option><option selected>Double-storey</option><option>Triple-storey</option></select></label>
+<label class="fld">Structure<input class="inp" value="RCC framed structure"></label><label class="fld">Roof<input class="inp" value="RCC roof"></label><label class="fld">Walls and finish<input class="inp" value="Brick masonry, cement plaster and quality paint"></label><label class="fld">Flooring<input class="inp" value="Marble and ceramic tiles, with marble at the main entrance and staircase"></label><label class="fld">Doors<input class="inp" value="Solid wooden / ply flush doors"></label><label class="fld">Windows<input class="inp" value="Wooden windows with glass panels"></label><label class="fld">Electrical<input class="inp" value="Concealed electrical wiring with standard fittings and fixtures"></label>
+</div>
+<div class="fgrid fg260">
+<label class="fld">Ground floor accommodation<textarea class="inp ta" style="height:72px">one bedroom with attached bathroom, a TV lounge, a furnished kitchen, an entrance lobby, a car porch and a staircase to the first floor</textarea></label>
+<label class="fld">First floor accommodation<textarea class="inp ta" style="height:72px">one bedroom, a bathroom, a lounge and a terrace</textarea></label>
+</div>
+<fieldset class="fs"><legend>Does the covered area measured on site match the approved building plan?</legend><div class="rads"><label class="rad"><input type="radio" name="plan" checked> Yes</label><label class="rad"><input type="radio" name="plan"> No</label></div></fieldset>
+<div class="fgrid fg180">
+<label class="fld">Building age<span class="ig"><input class="inp" value="3-4"><span class="sfx">years</span></span></label>
+<label class="fld">Expected life<span class="ig"><input class="inp num" type="number" inputmode="numeric" value="35"><span class="sfx">years</span></span></label>
+<label class="fld">Condition<select class="inp"><option selected>Good</option><option>Very Good</option><option>Average</option><option>Poor</option></select></label>
+</div>
+<div>
+<div class="sublbl">11. Covered area of building and rate per sft</div>
+<div class="tbox">
+<table style="min-width:480px">
+<thead><tr><th class="th">Item</th><th class="th" style="width:26%">Covered area</th><th class="th" style="width:26%">Rate</th><th class="th r">Amount</th></tr></thead>
+<tbody>
+<tr><td class="td">Ground floor</td><td class="td" style="padding:6px 8px"><span class="ig"><input class="inp num" aria-label="Ground floor covered area" type="number" inputmode="numeric" value="700" style="height:36px"><span class="sfx">sft</span></span></td><td class="td" style="padding:6px 8px"><span class="ig"><input class="inp num" aria-label="Ground floor rate" type="number" inputmode="numeric" value="3500" style="height:36px"><span class="sfx">Rs/sft</span></span></td><td class="td num r">Rs. 2,450,000</td></tr>
+<tr><td class="td">First floor</td><td class="td" style="padding:6px 8px"><span class="ig"><input class="inp num" aria-label="First floor covered area" type="number" inputmode="numeric" value="467" style="height:36px"><span class="sfx">sft</span></span></td><td class="td" style="padding:6px 8px"><span class="ig"><input class="inp num" aria-label="First floor rate" type="number" inputmode="numeric" value="3200" style="height:36px"><span class="sfx">Rs/sft</span></span></td><td class="td num r">Rs. 1,494,400</td></tr>
+<tr><td class="td">Boundary wall, other civil work</td><td class="td" style="color:#6B7785">Lump sum</td><td class="td" style="padding:6px 8px"><span class="ig"><input class="inp num" aria-label="Boundary wall and other civil work amount" type="number" inputmode="numeric" value="150000" style="height:36px"><span class="sfx">Rs</span></span></td><td class="td num r">Rs. 150,000</td></tr>
+<tr><td class="td tot" colspan="3">12. Total cost of building</td><td class="td num r tot">Rs. 4,094,400</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section id="sec-7" class="panel">
+<div class="ph"><h2 class="pt">13. Forced sale value</h2><span class="sm">Report sections 13–14</span></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:14px">
+<div class="fgrid">
+<label class="fld">Less FSV factor<span class="ig"><input class="inp num" type="number" inputmode="decimal" value="15"><span class="sfx">%</span></span></label>
+</div>
+<div class="tbox">
+<table>
+<thead><tr><th class="th">Description</th><th class="th r">Market value</th><th class="th r">Less</th><th class="th r">FSV</th></tr></thead>
+<tbody>
+<tr><td class="td">Land</td><td class="td num r">Rs. 2,497,500</td><td class="td num r">15%</td><td class="td num r">Rs. 2,122,875</td></tr>
+<tr><td class="td">Building</td><td class="td num r">Rs. 4,094,400</td><td class="td num r">15%</td><td class="td num r">Rs. 3,480,240</td></tr>
+<tr><td class="td" style="font-weight:700">Total</td><td class="td num r">Rs. 6,591,900</td><td class="td num r"></td><td class="td num r" style="font-weight:700">Rs. 5,603,115</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="sec-8" class="panel">
+<div class="ph"><h2 class="pt">Location plan, map and photographs</h2><span class="num sm">17 photographs</span></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:18px">
+<div class="fgrid fg240">
+<div class="fld">Location plan
+<div class="imgph" style="height:150px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"></path><path d="M9 3v15M15 6v15"></path></svg><span>location-plan.jpg</span></div>
+<span style="display:flex;gap:8px"><button type="button" class="btn" style="height:32px;font-size:13px">Remove</button></span>
+</div>
+<div class="fld">Google Map
+<div class="imgph mapph" style="height:150px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span>Map pin added</span></div>
+<span style="display:flex;gap:8px"><button type="button" class="btn" style="height:32px;font-size:13px">Remove</button></span>
+</div>
+</div>
+<div class="fld">Different views of property
+<div class="phgrid">
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">1. Front elevation</span><button type="button" class="phx" aria-label="Remove photo 1, Front elevation">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">2. Main entrance</span><button type="button" class="phx" aria-label="Remove photo 2, Main entrance">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">3. Car porch</span><button type="button" class="phx" aria-label="Remove photo 3, Car porch">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">4. Street view</span><button type="button" class="phx" aria-label="Remove photo 4, Street view">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">5. Entrance lobby</span><button type="button" class="phx" aria-label="Remove photo 5, Entrance lobby">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">6. TV lounge</span><button type="button" class="phx" aria-label="Remove photo 6, TV lounge">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">7. Kitchen</span><button type="button" class="phx" aria-label="Remove photo 7, Kitchen">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">8. Ground floor bedroom</span><button type="button" class="phx" aria-label="Remove photo 8, Ground floor bedroom">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">9. Attached bathroom</span><button type="button" class="phx" aria-label="Remove photo 9, Attached bathroom">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">10. Staircase</span><button type="button" class="phx" aria-label="Remove photo 10, Staircase">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">11. First floor lounge</span><button type="button" class="phx" aria-label="Remove photo 11, First floor lounge">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">12. First floor bedroom</span><button type="button" class="phx" aria-label="Remove photo 12, First floor bedroom">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">13. First floor bathroom</span><button type="button" class="phx" aria-label="Remove photo 13, First floor bathroom">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">14. Terrace</span><button type="button" class="phx" aria-label="Remove photo 14, Terrace">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">15. Electric meter</span><button type="button" class="phx" aria-label="Remove photo 15, Electric meter">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">16. Gas meter</span><button type="button" class="phx" aria-label="Remove photo 16, Gas meter">×</button></div>
+<div class="phc"><div class="imgph" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"  aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></div><span class="phcap">17. Rear view</span><button type="button" class="phx" aria-label="Remove photo 17, Rear view">×</button></div>
+<button type="button" class="drop" style="aspect-ratio:4 / 3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg><span style="font-weight:500;color:#0A4D8C">Add photo</span></button>
+</div>
+<span class="hint">Photos print in the report under "Different views of property", in this order.</span>
+</div>
+</div>
+</section>
+</div>
+<aside class="panel sticky sumary" aria-label="Valuation summary">
+<div class="ph"><h2 class="pt">Valuation summary</h2></div>
+<div class="pb" style="padding:18px;display:flex;flex-direction:column;gap:11px">
+<div class="srow"><span>I. Land</span><span class="num">Rs. 2,497,500</span></div>
+<div class="srow"><span>II. Building</span><span class="num">Rs. 4,094,400</span></div>
+<div class="srow"><span>Covered area</span><span class="num">1167 sft</span></div>
+<div class="stot"><div style="font-size:12px;color:#536171">Total assessed present market value</div><div class="num" style="font-size:24px;font-weight:600">Rs. 6,591,900</div></div>
+<div class="srow"><span>Forced sale value</span><span class="num" style="font-weight:600;color:#16212D">Rs. 5,603,115</span></div>
+<div class="srow stot"><span>Report</span><span class="num">9 pages · 17 photos</span></div>
+<a class="btn btnp" style="width:100%;height:42px" href="../08-report/index.html">Save and generate report</a>
+<a class="btn" style="width:100%" href="../04-all-valuations/index.html">Save as draft</a>
+<div style="font-size:12px;color:#6B7785;line-height:1.5">The report is created as a Draft and sent to a reviewer for approval.</div>
+</div>
+</aside>
+</form>
+</div>
+</main>
+</div>
+<nav class="tabbar" aria-label="Primary">
+<a class="tab" href="../03-dashboard/index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg>Home</a>
+<a class="tab" href="../04-all-valuations/index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>Valuations</a>
+<a class="tab tabnew" href="../07-new-valuation/index.html" aria-label="New valuation"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"  aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></a>
+<a class="tab" href="../05-awaiting-approval/index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"  aria-hidden="true"><path d="M9 12l2 2 4-4"></path><circle cx="12" cy="12" r="9"></circle></svg>Approvals</a>
+<a class="tab" href="../01-sign-in/index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"></path><path d="M10 17l5-5-5-5"></path><path d="M15 12H4"></path></svg>Sign out</a>
+</nav>
+</div>
+</body>
+</html>
